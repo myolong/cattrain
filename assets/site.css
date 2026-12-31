@@ -41,17 +41,3 @@ body.page { max-width: 640px; }
 .page code { background: #fbe9d6; border-radius: 6px; padding: 0 4px; font-size: 14px; }
 .page .more-read { margin: 22px 0; }
 
-/* 한 판 게임 첫 화면 */
-.hub .game-list { display: grid; gap: 16px; margin: 6px 0 10px; }
-.hub .game-card { display: block; background: #fff; border: 3px solid var(--line); border-radius: 20px; overflow: hidden; text-decoration: none; color: var(--text); box-shadow: 0 5px 0 #f0c9a0; }
-.hub .game-card:active { transform: translateY(3px); box-shadow: 0 2px 0 #f0c9a0; }
-.hub .game-card img { display: block; width: 100%; height: auto; }
-.hub .g-body { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px 14px; font-size: 14.5px; line-height: 1.5; }
-.hub .g-body b { font-family: 'Jua', sans-serif; font-weight: 400; font-size: 24px; color: #d9541e; }
-.hub .g-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
-.hub .g-tags i { font-style: normal; background: #fbe9d6; color: #8a4a1c; border-radius: 999px; padding: 1px 10px; font-size: 12.5px; }
-@media (min-width: 900px) {
-  body.page.hub { max-width: 1040px; }
-  .hub .game-list { grid-template-columns: repeat(3, 1fr); }
-  .hub main > h1, .hub main > .lead { text-align: center; }
-}
